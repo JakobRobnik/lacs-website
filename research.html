@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research · Laboratory for Astrophysics, Cosmology and Statistics</title>
+  <meta name="description" content="A research group connecting cosmology, exoplanets and computational statistics. Starting in Ljubljana in the second half of 2027.">
+  <meta name="theme-color" content="#0b1828">
+  <link rel="alternate" hreflang="en" href="research.html">
+  <link rel="alternate" hreflang="sl" href="sl/research.html">
+  <link rel="alternate" hreflang="x-default" href="research.html">
+  <link rel="icon" href="assets/sigma-fishing-logo-ivory-v4.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+  
+</head>
+<body class="page-research">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="sidebar">
+    <a class="brand" href="index.html" aria-label="Laboratory for Astrophysics, Cosmology and Statistics — Home"><img src="assets/sigma-fishing-logo-ivory-v4.png" width="1254" height="1254" alt=""><span>Laboratory for Astrophysics, Cosmology and Statistics</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-navigation" hidden>Menu <span aria-hidden="true">☰</span></button>
+    <div class="sidebar-content" id="site-navigation">
+      <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home<span class="nav-arrow" aria-hidden="true">↗</span></a><a href="research.html" aria-current="page">Research<span class="nav-arrow" aria-hidden="true">↗</span></a><a href="members.html">Members<span class="nav-arrow" aria-hidden="true">↗</span></a><a href="events.html">Events<span class="nav-arrow" aria-hidden="true">↗</span></a><a href="apply.html">Apply<span class="nav-arrow" aria-hidden="true">↗</span></a></nav>
+      <div class="sidebar-bottom"><p>Ljubljana, Slovenia</p><nav class="language-switch" aria-label="Language"><a href="research.html" lang="en" hreflang="en" aria-current="true">English</a><span aria-hidden="true">/</span><a href="sl/research.html" lang="sl" hreflang="sl">Slovenščina</a></nav></div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" class="page-content"><header class="page-heading"><p class="eyebrow">Ljubljana, Slovenia</p><h1>Research</h1><p class="lede">Progress at the frontiers of data-driven science increasingly depends on extracting reliable information from massive and complex datasets, where the signals of interest are often faint and rare. Our goal is to meet this challenge by developing computational tools that can scale to large datasets and parameter spaces, while maintaining statistical rigor and scientific interpretability.</p></header>
+    <nav class="research-nav" aria-label="Research areas"><a href="#exoplanets">Exoplanets</a><a href="#computational-statistics">Computational statistics</a><a href="#cosmology">Cosmology</a></nav>
+    <section class="research-section" id="exoplanets" aria-labelledby="exoplanets-title">
+      <div class="section-heading"><h2 id="exoplanets-title">Exoplanets</h2><p>“How common are planets that can support life as we know it?” is one of the most fundamental questions in modern astronomy. Currently, we do not have a sufficient number of confirmed detections of terrestrial Earth-like planets in the habitable zone of Sun-like stars to enable measurements of their occurrence rate. Instead, the occurrence rate is measured for larger planets and extrapolated.</p><p>Our goal is to directly measure the occurrence rate by performing a statistical population analysis on individually unreliable Earth-like planet candidates. We would like to understand how the occurrence rate depends on the planet’s properties, such as eccentricity, as well as on its environment: stellar properties, presence of the other planets and stars in the system, etc. This will greatly improve our understanding of planet habitability, provide observational tests of the rocky planet formation theories, and guide the design and allocation time of the future exoplanet surveys.</p></div>
+      <figure class="research-figure">
+    <a class="figure-link" href="assets/research/null-signal-templates.png" aria-label="View full-size figure: Exoplanets">
+      <img src="assets/research/null-signal-templates.png" width="900" height="420" alt="Black periodic transit template and orange null-signal template, with arrows marking the random time shifts of individual transits." loading="lazy">
+    </a>
+    <figcaption><p>Periodic transit models (black) and templates with randomly shifted transit times (orange), used to assess false alarms.</p>
+      <span><a href="https://arxiv.org/abs/2509.07409v1">Robnik &amp; Seljak (2025), arXiv v1, figure 1</a>.
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Extracted from the paper; labels and data unchanged.</span>
+    </figcaption>
+  </figure><h3 class="eyebrow">Selected papers</h3><ul class="papers"><li>
+    <span class="paper-year">2026</span>
+    <div><h4><a href="https://doi.org/10.1093/mnras/stag419">Exoplanet transit search at the detection limit: detection and false alarm vetting pipeline <span aria-hidden="true">↗</span></a></h4>
+    <p>Jakob Robnik, Uroš Seljak, Jon M. Jenkins &amp; Steve Bryson</p><span class="paper-venue">MNRAS</span></div>
+  </li><li>
+    <span class="paper-year">2025</span>
+    <div><h4><a href="https://www.pnas.org/doi/10.1073/pnas.2513927122">Reassessment of Kepler’s habitable zone Earth-like exoplanets with data-driven null signal templates <span aria-hidden="true">↗</span></a></h4>
+    <p>Jakob Robnik &amp; Uroš Seljak</p><span class="paper-venue">PNAS 122 (41), e2513927122</span></div>
+  </li></ul>
+    </section><section class="research-section" id="computational-statistics" aria-labelledby="computational-statistics-title">
+      <div class="section-heading"><h2 id="computational-statistics-title">Computational statistics</h2><p>High-dimensional Markov chain Monte Carlo (MCMC) is a common bottleneck in scientific applications, ranging from Bayesian inference to statistical physics and lattice field theories. We have developed Microcanonical Langevin Monte Carlo (MCLMC), which is the first ever out-of-the-box MCMC algorithm without Metropolis adjustment. Avoiding the adjustment gives it superior scaling with the dimensionality of the problem, while still maintaining error guarantees through a tuning scheme that we have developed.</p><p>We have also developed a new class of methods called the late adjusted sampler. These schemes combine fast unadjusted convergence with adjustment to obtain unbiased results.</p></div>
+      <figure class="research-figure">
+    <a class="figure-link" href="assets/research/laps-figure-3.png" aria-label="View full-size figure: Computational statistics">
+      <img src="assets/research/laps-figure-3.png" width="1640" height="1080" alt="Six panels show LAPS chains in red approaching a banana-shaped target density in black, at 0, 5, 10, 15, 20 and 25 gradient evaluations per chain." loading="lazy">
+    </a>
+    <figcaption><p>LAPS chains (red) approaching the banana-shaped target density (black) after 0–25 gradient evaluations per chain.</p>
+      <span><a href="https://proceedings.mlr.press/v300/robnik26a.html">Robnik &amp; Seljak (2026), figure 3</a>.
+      Extracted from the paper; labels and data unchanged.</span>
+    </figcaption>
+  </figure><h3 class="eyebrow">Selected papers</h3><ul class="papers"><li>
+    <span class="paper-year">2023</span>
+    <div><h4><a href="https://www.jmlr.org/papers/v24/22-1450.html">Microcanonical Hamiltonian Monte Carlo <span aria-hidden="true">↗</span></a></h4>
+    <p>Jakob Robnik, G. Bruno De Luca, Eva Silverstein &amp; Uroš Seljak</p><span class="paper-venue">JMLR 24 (311), 1–34</span></div>
+  </li><li>
+    <span class="paper-year">2026</span>
+    <div><h4><a href="https://proceedings.mlr.press/v300/robnik26a.html">LAPS — Faster Parallel MCMC: Metropolis Adjustment Is Best Served Warm <span aria-hidden="true">↗</span></a></h4>
+    <p>Jakob Robnik &amp; Uroš Seljak</p><span class="paper-venue">AISTATS · PMLR 300</span></div>
+  </li></ul>
+    </section><section class="research-section" id="cosmology" aria-labelledby="cosmology-title">
+      <div class="section-heading"><h2 id="cosmology-title">Cosmology</h2><p>How much can the distribution of galaxies tell us about the Universe? We develop methods that reconstruct cosmic density fields and extract cosmological information. Recent work explores how field-level inference can sharpen the baryon acoustic oscillation signal in simulated galaxy surveys.</p></div>
+      <figure class="research-figure">
+    <a class="figure-link" href="assets/research/cosmology.png" aria-label="View full-size figure: Cosmology">
+      <img src="assets/research/cosmology.png" width="1958" height="495" alt="Five density maps compare a simulated galaxy field, three reconstruction methods and the initial linear field, with a shared colour scale." loading="lazy">
+    </a>
+    <figcaption><p>Reconstructing a simulated density field. Projections through slices 125 Mpc/h thick compare traditional, explicit and implicit methods.</p>
+      <span><a href="https://arxiv.org/abs/2603.15732v1">Bayer et al. (2026), arXiv v1, figure 2</a>.
+      Extracted from the paper; labels and data unchanged.</span>
+    </figcaption>
+  </figure><h3 class="eyebrow">Selected papers</h3><ul class="papers"><li>
+    <span class="paper-year">2026</span>
+    <div><h4><a href="https://arxiv.org/abs/2603.15732">Field-Level Inference from Galaxies: BAO Reconstruction <span aria-hidden="true">↗</span></a></h4>
+    <p>Adrian E. Bayer, Liam Parker, David Valcin, Shi-Fan Chen, Chirag Modi &amp; Uroš Seljak</p><span class="paper-venue">arXiv:2603.15732</span></div>
+  </li></ul>
+    </section><p class="source-note">Figures reproduce results from the cited papers. They are not new analyses performed for this website.</p></main>
+  <footer class="site-footer"><span>Laboratory for Astrophysics, Cosmology and Statistics</span><a href="mailto:robnik@ias.edu">Contact <span aria-hidden="true">↗</span></a></footer>
+</body>
+</html>
